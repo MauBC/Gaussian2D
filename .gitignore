@@ -1,0 +1,87 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+.env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Conda
+.conda/
+conda-meta/
+
+# Variables de entorno / secretos
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+clave*.json
+*credential*.json
+*secret*.json
+
+# Resultados generados
+salidas/
+outputs/
+output/
+resultados/
+runs/
+snapshots/
+checkpoints/
+logs/
+*.log
+
+# Imagenes o data local
+data/
+datasets/
+dataset/
+
+# Modelos / tensores guardados
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.npz
+*.npy
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# Matplotlib cache
+.matplotlib/
+
+# Archivos grandes comunes
+*.mp4
+*.avi
+*.mov
+*.gif
+*.zip
+*.rar
+*.7z
